@@ -48,7 +48,4 @@ wget -O adminer.php https://github.com/vrana/adminer/releases/download/v5.4.1/ad
 
 Nyt adminerin pitäisi olla käytössä `http://localhost/adminer.php`-osoitteessa.
 
-## Docker
-
-Asennetaan Docker [virallisten "Install using the apt repository"-ohjeen mukaan](https://docs.docker.com/engine/install/debian/#install-using-the-repository). Muista tehdä otsikon alta kaikki kohdat ykkösestä kolmoseen.
 
